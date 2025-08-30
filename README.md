@@ -1,70 +1,49 @@
-# Getting Started with Create React App
+# 🟢 Nested Checkbox Component (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project demonstrates a **nested checkbox tree** in React, with **Select All**, parent/child relationships, and **indeterminate states**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🎯 Features
+- ✅ **Select All** → checks/unchecks everything.
+- ✅ **Parent Categories** (Fruits / Vegetables):
+  - Checking → selects all children.
+  - Unchecking → deselects all children.
+  - Partially checked children → parent shows **indeterminate state**.
+- ✅ **Child Items** (e.g., Apple, Banana, Carrot, etc.):
+  - Automatically update parent category state.
+- ✅ **Show Selected Items** section:
+  - Displays all currently selected leaf items in real time.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🚀 Getting Started
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+1. **Clone this repo / create a React app:**
 
-### `npm test`
+npx create-react-app nested-checkbox
+cd nested-checkbox
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+2. Start the app:
 
-### `npm run build`
+npm start
+Open http://localhost:3000/ in your browser.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+3. 🖼️ UI Preview
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* Main UI: Nested checkboxes with Select All, Fruits, Vegetables, and children.
+* Selected Items Section: Displays currently selected items in a clean list.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+4. 🧪 Example Usage
 
-### `npm run eject`
+* Select "Select All" → All items checked.
+* Uncheck "Select All" → All items unchecked.
+* Check "Fruits" → Apple, Banana, Orange all checked.
+* Select only Apple + Banana → "Fruits" shows indeterminate, list shows [Apple, Banana].
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+5. 🛠️ Tech Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+* React (Hooks)
+* Plain CSS (for styling)
+* No external UI libraries required
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
